@@ -1,10 +1,14 @@
 # 光影 LightView
 
+**简体中文** | [English](README.en.md)
+
 光影是一款 Windows x64 图片查看与标注工具，支持快速翻图、多标签浏览、瀑布流图片库和文件夹收藏。
 
 ## 下载 V0.6.0 Preview
 
-在仓库的 **Releases** 页面打开 `v0.6.0-preview`，下载 `LightView-0.6.0-win-x64.zip`。完整解压后运行 `LightView.exe`，无需单装 .NET。源代码和 SHA256 校验文件随同一版本提供。预览包尚未签名。详见 [使用说明](使用说明.md) 和 [发布说明](RELEASE-NOTES.md)。
+[下载 Windows x64 便携包](https://github.com/Barnett-JH/LightView/releases/download/v0.6.0-preview/LightView-0.6.0-win-x64.zip) · [发布说明、源码与 SHA256 校验文件](https://github.com/Barnett-JH/LightView/releases/tag/v0.6.0-preview)
+
+完整解压后运行 `LightView.exe`。便携包自带 .NET 运行时，程序尚未签名。首次启动默认使用简体中文，按 `Ctrl + ,` 打开设置，在「语言」中选择显示语言，点「应用」保存。[使用说明](使用说明.md)
 
 ## 功能
 
