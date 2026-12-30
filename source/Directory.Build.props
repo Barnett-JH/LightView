@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <!-- Central app version: change ONLY here to update all platform projects -->
+    <IgVersion>0.6.0.0</IgVersion>
+    <IgReleaseType>preview</IgReleaseType>
+    <IgUpdateChannel>stable</IgUpdateChannel>
+
+    <!-- App bundle version. Leave empty to derive from IgVersion -->
+    <IgBundleShortVersion>0.6.0</IgBundleShortVersion>
+    <IgBundleBuild>14</IgBundleBuild>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/LightView/">
+    <File Path="README.md" />
+    <File Path="Build-LightView.ps1" />
+    <File Path="Test-Images.ps1" />
+    <File Path="NOTICE.md" />
+    <File Path="LICENSE" />
+    <File Path="source/Directory.Build.props" />
+    <File Path="source/Directory.Build.targets" />
+    <File Path="source/Directory.Packages.props" />
+  </Folder>
+  <Project Path="source/ImageGlass.Lib/ImageGlass.Lib.csproj" />
+  <Project Path="source/ImageGlass.Win32/ImageGlass.Win32.csproj" />
+</Solution>

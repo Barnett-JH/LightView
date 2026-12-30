@@ -1,0 +1,43 @@
+<UserControl x:Class="ImageGlass.Common.Windows.EditorSurface"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ThemeVariantScope RequestedThemeVariant="Dark">
+    <Grid RowDefinitions="Auto,Auto,*" Background="#15171C">
+        <Grid ColumnDefinitions="Auto,*,Auto" Background="#24272E" Margin="0">
+            <StackPanel Orientation="Horizontal" Spacing="6" Margin="10,8">
+                <Button x:Name="EditBack" Content="‹  返回" ToolTip.Tip="退出编辑，返回看图" />
+                <TextBlock Text="粗细" Margin="10,0,2,0" VerticalAlignment="Center" Foreground="#CBD2DC"/>
+                <Button x:Name="EditMinus" Content="−" />
+                <TextBlock x:Name="EditSize" Width="46" TextAlignment="Center" VerticalAlignment="Center" Foreground="White"/>
+                <Button x:Name="EditPlus" Content="+" />
+            </StackPanel>
+            <Grid Grid.Column="1" ColumnDefinitions="Auto,*" Margin="5,0">
+                <TextBlock x:Name="EditZoom" Foreground="#76DCD0" VerticalAlignment="Center"
+                           ToolTip.Tip="滚轮缩放 · 按住空格并拖动鼠标左键平移"/>
+                <TextBlock x:Name="EditHint" Grid.Column="1" Foreground="#CBD2DC" TextTrimming="CharacterEllipsis"
+                           VerticalAlignment="Center" HorizontalAlignment="Center" Margin="6,0"/>
+            </Grid>
+            <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8" Margin="10,8">
+                <Button x:Name="EditCopy" Content="复制" ToolTip.Tip="复制到剪贴板  Ctrl+C"/>
+                <Button x:Name="EditSave" Content="另存副本" ToolTip.Tip="另存为 PNG  Ctrl+S"
+                        Classes="accent" Padding="16,5"/>
+            </StackPanel>
+        </Grid>
+        <StackPanel Grid.Row="1" Background="#30343C">
+            <StackPanel x:Name="EditConfirm" IsVisible="False" Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12" Margin="6">
+                <TextBlock Text="还有未保存的编辑" Foreground="White" VerticalAlignment="Center"/>
+                <Button x:Name="EditKeep" Content="继续编辑"/>
+                <Button x:Name="EditDiscard" Content="放弃并退出"/>
+            </StackPanel>
+            <StackPanel x:Name="EditTextPanel" IsVisible="False" Orientation="Horizontal" HorizontalAlignment="Center" Spacing="8" Margin="6">
+                <TextBox x:Name="EditText" Width="260" MaxLength="150" PlaceholderText="输入文字，按回车确认"/>
+                <Button x:Name="EditApplyText" Content="添加文字"/>
+            </StackPanel>
+        </StackPanel>
+        <Border Grid.Row="2" x:Name="EditCanvas" Background="Transparent" Cursor="Cross"
+                ClipToBounds="True" Focusable="True">
+            <Image x:Name="EditPreview" Stretch="Fill" IsHitTestVisible="False"/>
+        </Border>
+    </Grid>
+    </ThemeVariantScope>
+</UserControl>

@@ -1,0 +1,26 @@
+name: 报告问题
+description: 报告光影的崩溃、显示或操作问题
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 光影版本
+      description: 请填写「关于」页显示的版本。
+      placeholder: 0.6.0.0-preview-win-x64
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤和实际结果
+      description: 请描述预期行为。若涉及特定图片，请只提供可以公开分享的样本，并移除日志中的个人路径。
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+<UserControl x:Class="ImageGlass.Common.Windows.PhotoLibrary"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Focusable="True">
+    <UserControl.Styles>
+        <Style Selector="Button.tile /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#1B2C38"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+        </Style>
+        <Style Selector="Button.tile:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#263E50"/>
+            <Setter Property="BorderBrush" Value="#6495A5"/>
+        </Style>
+        <Style Selector="Button.chosen /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="BorderBrush" Value="#52D4BF"/>
+            <Setter Property="Background" Value="#1C464A"/>
+        </Style>
+        <Style Selector="Button.mode /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#216065"/>
+            <Setter Property="BorderBrush" Value="#358885"/>
+        </Style>
+    </UserControl.Styles>
+    <ThemeVariantScope RequestedThemeVariant="Dark">
+        <Grid RowDefinitions="Auto,*,Auto">
+            <Grid ColumnDefinitions="Auto,*,Auto,Auto" ColumnSpacing="10" Margin="14,12">
+                <TextBlock x:Name="Total" FontSize="14" FontWeight="SemiBold" Foreground="#DDE9F0" VerticalAlignment="Center"/>
+                <TextBox Grid.Column="1" x:Name="Search" PlaceholderText="搜索文件名  Ctrl+F" MaxWidth="340"
+                         HorizontalAlignment="Stretch" FontSize="13" CornerRadius="6"/>
+                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="4">
+                    <Button x:Name="GridMode" Content="网格" Foreground="White" Padding="12,5"/>
+                    <Button x:Name="FlowMode" Content="瀑布流" Foreground="White" Padding="12,5"/>
+                </StackPanel>
+                <Button Grid.Column="3" x:Name="Browse" Content="打开文件夹" Foreground="White"/>
+            </Grid>
+            <ScrollViewer x:Name="Scroll" Grid.Row="1" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+                <Canvas x:Name="Surface" Background="Transparent" ClipToBounds="True"/>
+            </ScrollViewer>
+            <TextBlock Grid.Row="1" x:Name="Empty" HorizontalAlignment="Center" VerticalAlignment="Center"
+                       Text="打开文件夹，浏览其中的图片" FontSize="16" Foreground="#A4BDCA"/>
+            <Border Grid.Row="2" Background="#162733" Padding="15,7">
+                <Grid ColumnDefinitions="*,Auto">
+                    <TextBlock x:Name="Summary" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" FontSize="12" Foreground="#BDCFDC"/>
+                    <TextBlock Grid.Column="1" Text="单击看图   ·   中键新标签   ·   Esc 返回" Foreground="#98B6C8" FontSize="12"/>
+                </Grid>
+            </Border>
+        </Grid>
+    </ThemeVariantScope>
+</UserControl>

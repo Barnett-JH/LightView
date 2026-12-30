@@ -1,0 +1,11 @@
+name: 功能建议
+description: 提议改进光影
+labels: [enhancement]
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: 你想改善的操作
+      description: 请描述使用场景、目前遇到的问题和期望的结果。
+    validations:
+      required: true
